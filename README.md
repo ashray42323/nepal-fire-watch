@@ -27,7 +27,7 @@ static/world_110m.json         Plotly base map, served locally so maps work offl
 pip install -r requirements.txt
 streamlit run app.py
 ```
-The app opens at http://localhost:8501. To re-run the analysis: `pip install -r requirements-notebook.txt`, then open the notebook.
+The app opens at https://nepal-fire-watch.streamlit.app/. To re-run the analysis: `pip install -r requirements-notebook.txt`, then open the notebook.
 
 ## Put it online (free)
 1. Create a GitHub repository and upload this whole folder (keep the folder structure).
